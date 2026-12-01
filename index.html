@@ -1,0 +1,1877 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Noor Sons — Country Craft Bill of Lading (Legal 8.5×14 in)</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Arimo:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&family=Tinos:ital,wght@0,400;0,700;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <style id="main-styles">
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        background-color: #e8e4dc;
+        color: #1c1917;
+        font-family: 'Arimo', Arial, Helvetica, sans-serif;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      .hidden {
+        display: none !important;
+      }
+
+      .font-doc-serif {
+        font-family: 'Tinos', 'Times New Roman', Times, serif;
+      }
+
+      .font-doc-sans {
+        font-family: 'Arimo', Arial, Helvetica, sans-serif;
+      }
+
+      .ink-stroke {
+        -webkit-text-stroke: 0.22px #000000;
+      }
+
+      .app-shell {
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+      }
+
+      .top-header {
+        background: #ffffff;
+        border-bottom: 1px solid #d6d3d1;
+        padding: 0 24px;
+        height: 56px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 32px;
+        position: sticky;
+        top: 0;
+        z-index: 30;
+      }
+
+      .brand-wordmark {
+        font-family: 'Tinos', 'Times New Roman', Times, serif;
+        font-size: 20px;
+        font-weight: 700;
+        color: #1c1917;
+        text-decoration: none;
+        white-space: nowrap;
+      }
+
+      .top-nav {
+        display: flex;
+        align-items: center;
+        gap: 24px;
+      }
+
+      .nav-link {
+        background: transparent;
+        border: none;
+        border-bottom: 2px solid transparent;
+        padding: 4px 0;
+        font-size: 14px;
+        font-weight: 500;
+        color: #57534e;
+        cursor: pointer;
+        white-space: nowrap;
+      }
+
+      .nav-link:hover,
+      .nav-link.active {
+        color: #1c1917;
+      }
+
+      .nav-link.active {
+        border-bottom-color: #1c1917;
+      }
+
+      .btn-primary {
+        background: #1c1917;
+        color: #ffffff;
+        border: none;
+        border-radius: 6px;
+        padding: 8px 16px;
+        font-size: 12px;
+        font-weight: 600;
+        cursor: pointer;
+        white-space: nowrap;
+      }
+
+      .btn-primary:hover {
+        background: #292524;
+      }
+
+      .btn-primary:disabled {
+        opacity: 0.6;
+        cursor: not-allowed;
+      }
+
+      .btn-secondary {
+        background: #ffffff;
+        color: #292524;
+        border: 1px solid #d6d3d1;
+        border-radius: 6px;
+        padding: 6px 12px;
+        font-size: 12px;
+        font-weight: 500;
+        cursor: pointer;
+        white-space: nowrap;
+      }
+
+      .btn-secondary:hover {
+        background: #fafaf9;
+      }
+
+      .workspace-bar {
+        background: #f5f2ec;
+        border-bottom: 1px solid #d6d3d1;
+        padding: 10px 24px;
+      }
+
+      .workspace-inner {
+        max-width: 1200px;
+        margin: 0 auto;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+      }
+
+      .toolbar-left,
+      .toolbar-right {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        flex-wrap: wrap;
+      }
+
+      .segmented-control {
+        display: inline-flex;
+        padding: 2px;
+        background: #e7e5e4;
+        border: 1px solid #d6d3d1;
+        border-radius: 6px;
+      }
+
+      .seg-btn {
+        border: none;
+        background: transparent;
+        padding: 4px 12px;
+        font-size: 12px;
+        font-weight: 500;
+        color: #57534e;
+        border-radius: 4px;
+        cursor: pointer;
+      }
+
+      .seg-btn.active {
+        background: #ffffff;
+        color: #1c1917;
+      }
+
+      .paper-meta {
+        display: flex;
+        gap: 8px;
+        font-family: 'IBM Plex Mono', monospace;
+        font-size: 12px;
+        color: #57534e;
+      }
+
+      .save-feedback {
+        font-size: 12px;
+        font-weight: 500;
+        color: #292524;
+        margin-right: 4px;
+      }
+
+      .zoom-group {
+        display: flex;
+        gap: 4px;
+        padding-left: 8px;
+        border-left: 1px solid #d6d3d1;
+      }
+
+      .zoom-btn {
+        border: none;
+        background: transparent;
+        padding: 4px 8px;
+        border-radius: 4px;
+        font-family: 'IBM Plex Mono', monospace;
+        font-size: 12px;
+        color: #57534e;
+        cursor: pointer;
+      }
+
+      .zoom-btn.active {
+        background: #1c1917;
+        color: #ffffff;
+      }
+
+      .document-main {
+        flex: 1;
+        overflow: auto;
+        padding: 32px 16px;
+      }
+
+      .zoom-container {
+        width: 8.5in;
+        margin: 0 auto;
+        transform-origin: top center;
+        transition: transform 0.15s ease;
+      }
+
+      .sheet-frame {
+        box-shadow: 0 14px 38px rgba(28, 25, 23, 0.16);
+        border: 1px solid #d6d3d1;
+      }
+
+      .legal-sheet {
+        width: 8.5in;
+        height: 14in;
+        padding: 0.36in 0.45in 0.38in 0.45in;
+        background: #ffffff;
+        color: #000000;
+        margin: 0 auto;
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+      }
+
+      .top-contact-strip {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        font-size: 11px;
+        line-height: 1.18;
+        letter-spacing: -0.01em;
+        font-weight: 500;
+        margin-bottom: 3px;
+      }
+
+      .contact-left {
+        width: 36%;
+        padding-top: 2px;
+      }
+
+      .contact-center {
+        width: 22%;
+        align-self: flex-end;
+        text-align: center;
+        padding-bottom: 1px;
+        font-size: 11.8px;
+      }
+
+      .contact-right {
+        width: 42%;
+        text-align: right;
+      }
+
+      .mt-1px { margin-top: 1px; }
+      .mt-2px { margin-top: 2px; }
+      .mt-3px { margin-top: 3px; }
+
+      .double-rule {
+        width: 100%;
+        border-top: 1.6px solid #000000;
+      }
+
+      .double-rule-gap {
+        height: 2.5px;
+      }
+
+      .double-rule-line {
+        width: 100%;
+        border-top: 1.6px solid #000000;
+      }
+
+      .header-band {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 7px 4px;
+      }
+
+      .logo-wrap {
+        width: 236px;
+        flex-shrink: 0;
+        padding-left: 2px;
+      }
+
+      .logo-wrap img {
+        width: 218px;
+        height: auto;
+        display: block;
+      }
+
+      .company-title-wrap {
+        flex: 1;
+        text-align: center;
+        padding-left: 10px;
+      }
+
+      .company-name {
+        font-size: 42px;
+        font-weight: 700;
+        line-height: 0.92;
+        letter-spacing: 0.02em;
+        margin: 0;
+        transform: scaleX(1.36);
+        transform-origin: center center;
+      }
+
+      .company-subtitle {
+        font-size: 11.5px;
+        font-weight: 500;
+        line-height: 1.2;
+        letter-spacing: 0.015em;
+        margin-top: 4px;
+        white-space: nowrap;
+      }
+
+      .company-address {
+        font-size: 11px;
+        font-weight: 500;
+        line-height: 1.2;
+        margin-top: 3px;
+        white-space: nowrap;
+      }
+
+      .doc-title {
+        font-size: 16.5px;
+        font-weight: 700;
+        text-align: center;
+        line-height: 1.2;
+        letter-spacing: 0.015em;
+        margin: 13px 0 9px 0;
+      }
+
+      .narrative-block {
+        font-size: 12.3px;
+        line-height: 1.98;
+      }
+
+      .line-row {
+        display: flex;
+        align-items: baseline;
+        gap: 5px;
+      }
+
+      .gap-2px { gap: 2px; }
+      .gap-3px { gap: 3px; }
+      .gap-4px { gap: 4px; }
+      .nowrap { white-space: nowrap; }
+      .flex-1 { flex: 1; }
+      .w-full { width: 100%; }
+      .w-58 { width: 58px; }
+      .w-84 { width: 84px; }
+      .w-104 { width: 104px; }
+      .w-224 { width: 224px; }
+      .w-228 { width: 228px; }
+      .w-238 { width: 238px; }
+
+      .fill-line {
+        display: inline-flex;
+        align-items: flex-end;
+        border-bottom: 1px solid #000000;
+        min-width: 30px;
+        height: 17px;
+        line-height: 1;
+        -webkit-text-stroke: 0;
+      }
+
+      .fill-line input {
+        width: 100%;
+        border: none;
+        background: rgba(255, 251, 235, 0.65);
+        padding: 0 4px 1px 4px;
+        font-family: 'Tinos', 'Times New Roman', Times, serif;
+        font-size: 12px;
+        line-height: 1;
+        color: #000000;
+        outline: none;
+      }
+
+      .fill-line input:focus {
+        background: rgba(254, 243, 199, 0.8);
+      }
+
+      .disclaimer-p {
+        font-size: 12px;
+        line-height: 1.32;
+        text-align: justify;
+        text-indent: 28px;
+        margin: 5px 0 0 0;
+      }
+
+      .particulars-section {
+        margin-top: 6px;
+        border-top: 1.25px solid #000000;
+        padding-top: 3px;
+      }
+
+      .particulars-heading {
+        font-size: 12.4px;
+        line-height: 1.2;
+        letter-spacing: 0.015em;
+        text-align: center;
+        margin-bottom: 4px;
+      }
+
+      .table-grid {
+        width: 100%;
+        height: 324px;
+        border-top: 1.25px solid #000000;
+        border-bottom: 1.25px solid #000000;
+        display: grid;
+        grid-template-columns: 384px 1fr;
+      }
+
+      .table-left {
+        display: flex;
+        flex-direction: column;
+        border-right: 1.25px solid #000000;
+      }
+
+      .table-headers,
+      .table-bodies {
+        display: grid;
+        grid-template-columns: 96px 96px 192px;
+      }
+
+      .table-headers {
+        border-bottom: 1.25px solid #000000;
+      }
+
+      .th-cell {
+        padding: 4px;
+        text-align: center;
+        font-size: 12px;
+        line-height: 1.12;
+      }
+
+      .border-r {
+        border-right: 1.25px solid #000000;
+      }
+
+      .table-bodies {
+        flex: 1;
+        border-bottom: 1.25px solid #000000;
+      }
+
+      .td-cell {
+        padding: 6px;
+      }
+
+      .td-cell textarea {
+        width: 100%;
+        height: 100%;
+        resize: none;
+        border: none;
+        background: rgba(255, 251, 235, 0.55);
+        padding: 2px;
+        font-family: 'Tinos', 'Times New Roman', Times, serif;
+        font-size: 12px;
+        line-height: 1.35;
+        color: #000000;
+        outline: none;
+      }
+
+      .td-cell textarea.text-center {
+        text-align: center;
+      }
+
+      .freight-box {
+        text-align: center;
+        padding: 4px 6px;
+      }
+
+      .freight-title {
+        font-size: 11.8px;
+        line-height: 1.15;
+        letter-spacing: 0.01em;
+      }
+
+      .freight-sub {
+        font-size: 9.8px;
+        line-height: 1.15;
+        margin-top: 1px;
+      }
+
+      .table-right {
+        padding: 6px 0 18px 10px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        font-size: 12px;
+        line-height: 1;
+      }
+
+      .terms-section {
+        margin-top: 8px;
+      }
+
+      .terms-lead {
+        font-size: 13.5px;
+        line-height: 1.3;
+        text-align: center;
+      }
+
+      .terms-body {
+        font-size: 13.5px;
+        line-height: 1.32;
+        text-align: justify;
+        margin: 5px 0 0 0;
+      }
+
+      .terms-indent {
+        text-indent: 54px;
+        margin-top: 6px;
+      }
+
+      .bottom-footer {
+        display: flex;
+        align-items: flex-end;
+        justify-content: space-between;
+        padding-top: 8px;
+      }
+
+      .footer-left {
+        width: 55%;
+      }
+
+      .shipper-risk {
+        font-size: 15.6px;
+        font-weight: 700;
+        line-height: 1.2;
+        letter-spacing: 0.01em;
+      }
+
+      .witness-text {
+        font-size: 13.8px;
+        line-height: 1.24;
+        margin-top: 2px;
+      }
+
+      .partner-block {
+        margin-top: 22px;
+      }
+
+      .partner-name {
+        font-size: 12.8px;
+        font-weight: 700;
+        line-height: 1.26;
+        letter-spacing: -0.01em;
+        transform: scaleX(0.95);
+        transform-origin: left;
+      }
+
+      .partner-address {
+        font-size: 11px;
+        line-height: 1.3;
+        margin-top: 2px;
+        -webkit-text-stroke: 0.18px #000000;
+      }
+
+      .footer-right {
+        width: 45%;
+        padding-left: 42px;
+        padding-bottom: 4px;
+      }
+
+      .for-noor-sons {
+        font-size: 12.2px;
+        margin-left: 50px;
+      }
+
+      .by-block {
+        margin-top: 30px;
+        padding-right: 28px;
+      }
+
+      .text-12px {
+        font-size: 12.2px;
+      }
+
+      .as-agent {
+        font-size: 9px;
+        text-align: right;
+        margin-top: 2px;
+        line-height: 1;
+      }
+
+      .for-tindal {
+        font-size: 11.8px;
+        margin-left: 76px;
+        margin-top: 16px;
+      }
+
+      .bl-no-row {
+        font-size: 11.8px;
+        margin-top: 20px;
+        padding-right: 12px;
+      }
+
+      .dated-row {
+        font-size: 11.8px;
+        margin-top: 22px;
+        padding-right: 12px;
+      }
+
+      .clean-preview .fill-line input,
+      .clean-preview .td-cell textarea {
+        background: transparent !important;
+      }
+
+      .saved-main {
+        max-width: 1120px;
+        width: 100%;
+        margin: 0 auto;
+        padding: 32px 24px;
+      }
+
+      .saved-card {
+        background: #ffffff;
+        border: 1px solid #d6d3d1;
+        border-radius: 8px;
+        overflow: hidden;
+      }
+
+      .saved-card-header {
+        padding: 16px 24px;
+        border-bottom: 1px solid #e7e5e4;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+        gap: 16px;
+      }
+
+      .saved-title {
+        margin: 0;
+        font-size: 20px;
+      }
+
+      .saved-sub {
+        margin: 4px 0 0 0;
+        font-size: 12px;
+        color: #57534e;
+      }
+
+      .search-input {
+        width: 240px;
+        padding: 6px 12px;
+        font-size: 12px;
+        border: 1px solid #d6d3d1;
+        border-radius: 6px;
+        background: #fafaf9;
+      }
+
+      .saved-empty {
+        padding: 56px 24px;
+        text-align: center;
+      }
+
+      .empty-title {
+        margin: 0;
+        font-size: 14px;
+        font-weight: 600;
+      }
+
+      .empty-desc {
+        margin: 6px auto 16px auto;
+        font-size: 12px;
+        color: #78716c;
+        max-width: 420px;
+      }
+
+      .table-scroll {
+        overflow-x: auto;
+      }
+
+      .saved-table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 12px;
+        text-align: left;
+      }
+
+      .saved-table th {
+        background: #fafaf9;
+        padding: 10px 16px;
+        border-bottom: 1px solid #e7e5e4;
+        color: #57534e;
+      }
+
+      .saved-table td {
+        padding: 10px 16px;
+        border-bottom: 1px solid #e7e5e4;
+      }
+
+      .text-right {
+        text-align: right;
+      }
+
+      .modal-backdrop {
+        position: fixed;
+        inset: 0;
+        background: rgba(0, 0, 0, 0.45);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 16px;
+        z-index: 50;
+      }
+
+      .modal-box {
+        background: #ffffff;
+        border: 1px solid #d6d3d1;
+        border-radius: 8px;
+        max-width: 440px;
+        width: 100%;
+        padding: 24px;
+      }
+
+      .modal-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 12px;
+      }
+
+      .modal-title {
+        margin: 0;
+        font-size: 18px;
+      }
+
+      .modal-sub {
+        margin: 4px 0 0 0;
+        font-size: 12px;
+        color: #57534e;
+      }
+
+      .modal-close {
+        background: transparent;
+        border: none;
+        font-size: 16px;
+        cursor: pointer;
+        color: #57534e;
+      }
+
+      .spec-list {
+        margin: 16px 0 0 0;
+        border-top: 1px solid #e7e5e4;
+        border-bottom: 1px solid #e7e5e4;
+        font-size: 12px;
+      }
+
+      .spec-row {
+        display: flex;
+        justify-content: space-between;
+        padding: 10px 0;
+        border-bottom: 1px solid #f5f5f4;
+      }
+
+      .spec-row:last-child {
+        border-bottom: none;
+      }
+
+      .spec-row dt {
+        color: #57534e;
+        font-weight: 500;
+      }
+
+      .spec-row dd {
+        margin: 0;
+        font-family: 'IBM Plex Mono', monospace;
+        font-weight: 500;
+      }
+
+      .modal-actions {
+        margin-top: 20px;
+        display: flex;
+        justify-content: flex-end;
+        gap: 8px;
+      }
+
+      @page {
+        size: 8.5in 14in;
+        margin: 0;
+      }
+
+      @media print {
+        html,
+        body {
+          width: 8.5in !important;
+          height: 14in !important;
+          margin: 0 !important;
+          padding: 0 !important;
+          background: #ffffff !important;
+          overflow: hidden !important;
+          -webkit-print-color-adjust: exact;
+          print-color-adjust: exact;
+        }
+
+        .no-print {
+          display: none !important;
+        }
+
+        .print-sheet-wrapper,
+        .zoom-container,
+        .sheet-frame {
+          padding: 0 !important;
+          margin: 0 !important;
+          transform: none !important;
+          box-shadow: none !important;
+          border: none !important;
+          width: 8.5in !important;
+          height: 14in !important;
+        }
+
+        .fill-line input,
+        .td-cell textarea {
+          background: transparent !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="top-header no-print">
+        <a href="#top" id="brand-link" class="brand-wordmark">Noor Sons</a>
+
+        <nav class="top-nav">
+          <button type="button" id="nav-document" class="nav-link active">
+            Legal Form
+          </button>
+          <button type="button" id="nav-saved" class="nav-link">
+            Saved Bills (<span id="saved-count">0</span>)
+          </button>
+          <button type="button" id="nav-print-guide" class="nav-link">
+            Print Setup
+          </button>
+        </nav>
+
+        <div class="header-cta-wrap">
+          <button type="button" id="btn-download-pdf" class="btn-primary">
+            Download Legal PDF
+          </button>
+        </div>
+      </header>
+
+      <div id="workspace-bar" class="workspace-bar no-print">
+        <div class="workspace-inner">
+          <div class="toolbar-left">
+            <div class="segmented-control">
+              <button type="button" id="mode-edit" class="seg-btn active">
+                Fill &amp; Edit
+              </button>
+              <button type="button" id="mode-blank" class="seg-btn">
+                Clean Preview
+              </button>
+            </div>
+            <div class="paper-meta">
+              <span>Legal 8.5 × 14 in</span>
+              <span aria-hidden="true">/</span>
+              <span>Single Sheet</span>
+            </div>
+          </div>
+
+          <div class="toolbar-right">
+            <span id="save-feedback" class="save-feedback"></span>
+            <button type="button" id="btn-sample" class="btn-secondary">
+              Fill Sample
+            </button>
+            <button type="button" id="btn-clear" class="btn-secondary">
+              Clear
+            </button>
+            <button type="button" id="btn-save" class="btn-secondary">
+              Save B/L
+            </button>
+            <button type="button" id="btn-download-html" class="btn-secondary">
+              Download HTML
+            </button>
+            <button type="button" id="btn-print" class="btn-secondary">
+              Print
+            </button>
+
+            <div class="zoom-group">
+              <button type="button" class="zoom-btn" data-zoom="0.75">75%</button>
+              <button type="button" class="zoom-btn" data-zoom="0.9">90%</button>
+              <button type="button" class="zoom-btn active" data-zoom="1">
+                100%
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <main id="view-document" class="document-main print-sheet-wrapper">
+        <div id="legal-zoom-container" class="zoom-container">
+          <div id="legal-sheet-frame" class="sheet-frame">
+            <div id="legal-sheet" class="legal-sheet">
+              <div>
+                <div class="top-contact-strip font-doc-sans">
+                  <div class="contact-left">
+                    <div>Telegram: &quot;LONCHUS&quot;</div>
+                    <div class="mt-1px">Email: noor_sons@hotmail.com</div>
+                  </div>
+                  <div class="contact-center">Est. 1983</div>
+                  <div class="contact-right">
+                    <div>Phones:2312619, 2202443</div>
+                    <div>2200082, 2205885</div>
+                    <div>Fax: 009221 - 2201143</div>
+                  </div>
+                </div>
+
+                <div class="double-rule">
+                  <div class="double-rule-gap"></div>
+                  <div class="double-rule-line"></div>
+                </div>
+
+                <div class="header-band">
+                  <div class="logo-wrap">
+                    <img
+                      id="ship-logo"
+                      src="noor-sons-ship-logo.png"
+                      alt="Noor Sons Ship Logo"
+                    />
+                  </div>
+                  <div class="company-title-wrap">
+                    <h1 class="company-name font-doc-serif">NOOR SONS</h1>
+                    <div class="company-subtitle font-doc-sans">
+                      CUSTOM CLEARING, FORWARDING &amp; SHIPPING AGENTS
+                    </div>
+                    <div class="company-address font-doc-sans">
+                      Shop No. 3 &amp; 4, Jumma House, Machi Mianin Road,
+                      Kharadar, Karachi.
+                    </div>
+                  </div>
+                </div>
+
+                <div class="double-rule">
+                  <div class="double-rule-gap"></div>
+                  <div class="double-rule-line"></div>
+                </div>
+
+                <h2 class="doc-title font-doc-serif">
+                  COUNTRY CRAFT BILL OF LADING
+                </h2>
+
+                <div class="narrative-block font-doc-serif ink-stroke">
+                  <div class="line-row">
+                    <span class="nowrap"
+                      >SHIPPED in good order and condition by M/s.</span
+                    >
+                    <span class="fill-line flex-1">
+                      <input
+                        type="text"
+                        data-field="shipperLine1"
+                        aria-label="Shipper Name Line 1"
+                      />
+                    </span>
+                  </div>
+
+                  <div class="line-row mt-3px">
+                    <span class="fill-line w-full">
+                      <input
+                        type="text"
+                        data-field="shipperLine2"
+                        aria-label="Shipper Name Line 2"
+                      />
+                    </span>
+                  </div>
+
+                  <div class="line-row mt-3px">
+                    <span class="nowrap">on board the country carft name</span>
+                    <span class="fill-line flex-1">
+                      <input
+                        type="text"
+                        data-field="craftName"
+                        aria-label="Country Craft Name"
+                      />
+                    </span>
+                    <span class="nowrap">E.G.M. No.</span>
+                    <span class="fill-line w-104">
+                      <input
+                        type="text"
+                        data-field="egmNo"
+                        aria-label="E.G.M. Number"
+                      />
+                    </span>
+                    <span class="nowrap">Regstration</span>
+                  </div>
+
+                  <div class="line-row mt-2px">
+                    <span class="nowrap">No.</span>
+                    <span class="fill-line w-58">
+                      <input
+                        type="text"
+                        data-field="registrationNo"
+                        aria-label="Registration Number"
+                      />
+                    </span>
+                    <span class="nowrap">Tonnage</span>
+                    <span class="fill-line w-228">
+                      <input
+                        type="text"
+                        data-field="tonnage"
+                        aria-label="Tonnage"
+                      />
+                    </span>
+                    <span class="nowrap">Registered at Port</span>
+                    <span class="fill-line flex-1">
+                      <input
+                        type="text"
+                        data-field="registeredAtPort"
+                        aria-label="Registered at Port"
+                      />
+                    </span>
+                  </div>
+
+                  <div class="line-row mt-2px">
+                    <span class="nowrap">owned by</span>
+                    <span class="fill-line w-238">
+                      <input
+                        type="text"
+                        data-field="ownedBy"
+                        aria-label="Owned by"
+                      />
+                    </span>
+                    <span class="nowrap">whereof</span>
+                    <span class="fill-line flex-1">
+                      <input
+                        type="text"
+                        data-field="tindalName"
+                        aria-label="Tindal Name"
+                      />
+                    </span>
+                    <span class="nowrap">is the Tindal for the</span>
+                  </div>
+
+                  <div class="line-row mt-2px">
+                    <span class="nowrap"
+                      >present voyage, now lying at the port of</span
+                    >
+                    <span class="fill-line w-224">
+                      <input
+                        type="text"
+                        data-field="lyingAtPort"
+                        aria-label="Lying at Port"
+                      />
+                    </span>
+                    <span class="nowrap">for carraige to</span>
+                    <span class="fill-line flex-1">
+                      <input
+                        type="text"
+                        data-field="carriageTo"
+                        aria-label="For Carriage To"
+                      />
+                    </span>
+                  </div>
+                </div>
+
+                <p class="disclaimer-p font-doc-serif ink-stroke">
+                  The Country Craft owner shall not be responsible for the loss
+                  or damage occasioned by the Act of God, the King&apos;s
+                  enemies, for and all every peril and danger of Seas Rivers and
+                  Navigation of Whatsoever kind and nature. Further this Bill of
+                  Lading is subject to the Rules &amp; Regulations of the Buyer
+                  and Shipper Chamber, Karachi.
+                </p>
+
+                <div class="particulars-section font-doc-serif">
+                  <div class="particulars-heading ink-stroke">
+                    PARTICULARS FURNISHED BY SHIPPERS OF GOODS
+                  </div>
+
+                  <div class="table-grid">
+                    <div class="table-left">
+                      <div class="table-headers ink-stroke">
+                        <div class="th-cell border-r">
+                          MARKS &amp;<br />NUMBERS
+                        </div>
+                        <div class="th-cell border-r">
+                          NO. OF<br />PACKAGES
+                        </div>
+                        <div class="th-cell">
+                          DESCRIPTION OF<br />PACKAGES AND GOODS
+                        </div>
+                      </div>
+
+                      <div class="table-bodies">
+                        <div class="td-cell border-r">
+                          <textarea
+                            data-field="marksAndNumbers"
+                            aria-label="Marks and Numbers"
+                          ></textarea>
+                        </div>
+                        <div class="td-cell border-r">
+                          <textarea
+                            data-field="noOfPackages"
+                            class="text-center"
+                            aria-label="Number of Packages"
+                          ></textarea>
+                        </div>
+                        <div class="td-cell">
+                          <textarea
+                            data-field="descriptionOfGoods"
+                            aria-label="Description of Packages and Goods"
+                          ></textarea>
+                        </div>
+                      </div>
+
+                      <div class="freight-box ink-stroke">
+                        <div class="freight-title">
+                          FREIGHT PAYABLE AT DESTINATION
+                        </div>
+                        <div class="freight-sub">
+                          Particulars of goods are those declared by the
+                          shippers
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="table-right ink-stroke">
+                      <div class="line-row">
+                        <span class="nowrap">Gross Wt.</span>
+                        <span class="fill-line flex-1">
+                          <input
+                            type="text"
+                            data-field="grossWt"
+                            aria-label="Gross Weight"
+                          />
+                        </span>
+                      </div>
+
+                      <div class="line-row">
+                        <span class="nowrap">Net Wt.</span>
+                        <span class="fill-line flex-1">
+                          <input
+                            type="text"
+                            data-field="netWt"
+                            aria-label="Net Weight"
+                          />
+                        </span>
+                      </div>
+
+                      <div class="line-row">
+                        <span class="nowrap">Original B/Ls</span>
+                        <span class="fill-line flex-1">
+                          <input
+                            type="text"
+                            data-field="originalBLs"
+                            aria-label="Original B/Ls"
+                          />
+                        </span>
+                      </div>
+
+                      <div class="line-row gap-4px">
+                        <span class="nowrap">Form &apos;E&apos; No.</span>
+                        <span class="fill-line flex-1">
+                          <input
+                            type="text"
+                            data-field="formENo"
+                            aria-label="Form E Number"
+                          />
+                        </span>
+                        <span class="nowrap">dt.</span>
+                        <span class="fill-line w-84">
+                          <input
+                            type="text"
+                            data-field="formEDate"
+                            aria-label="Form E Date"
+                          />
+                        </span>
+                      </div>
+
+                      <div class="line-row gap-4px">
+                        <span class="nowrap">S/Bill No</span>
+                        <span class="fill-line flex-1">
+                          <input
+                            type="text"
+                            data-field="sBillNo"
+                            aria-label="Shipping Bill Number"
+                          />
+                        </span>
+                        <span class="nowrap">dt.</span>
+                        <span class="fill-line w-84">
+                          <input
+                            type="text"
+                            data-field="sBillDate"
+                            aria-label="Shipping Bill Date"
+                          />
+                        </span>
+                      </div>
+
+                      <div class="line-row">
+                        <span class="nowrap">Order of</span>
+                        <span class="fill-line flex-1">
+                          <input
+                            type="text"
+                            data-field="orderOfLine1"
+                            aria-label="Order of Line 1"
+                          />
+                        </span>
+                      </div>
+
+                      <div class="line-row">
+                        <span class="fill-line w-full">
+                          <input
+                            type="text"
+                            data-field="orderOfLine2"
+                            aria-label="Order of Line 2"
+                          />
+                        </span>
+                      </div>
+
+                      <div class="line-row">
+                        <span class="nowrap">Notify</span>
+                        <span class="fill-line flex-1">
+                          <input
+                            type="text"
+                            data-field="notifyLine1"
+                            aria-label="Notify Line 1"
+                          />
+                        </span>
+                      </div>
+
+                      <div class="line-row">
+                        <span class="fill-line w-full">
+                          <input
+                            type="text"
+                            data-field="notifyLine2"
+                            aria-label="Notify Line 2"
+                          />
+                        </span>
+                      </div>
+
+                      <div class="line-row">
+                        <span class="nowrap">C/Agent</span>
+                        <span class="fill-line flex-1">
+                          <input
+                            type="text"
+                            data-field="cAgent"
+                            aria-label="Clearing Agent"
+                          />
+                        </span>
+                      </div>
+
+                      <div class="line-row">
+                        <span class="nowrap">L.C. No.</span>
+                        <span class="fill-line flex-1">
+                          <input
+                            type="text"
+                            data-field="lcNo"
+                            aria-label="L.C. Number"
+                          />
+                        </span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="terms-section font-doc-serif ink-stroke">
+                  <div class="terms-lead">
+                    The above particulars have been furnished and inserted in
+                    this BILL of Lading by the shippers themselves.
+                  </div>
+
+                  <p class="terms-body">
+                    The carriers do not admit the contents of die particulars
+                    furnished herein above and shall in no way be bound by these
+                    particulars. The contract evidence by this BILL of Lading
+                    shall have effect to the provisions of Bailment as adopted
+                    in Pakistan and only duty of reasonable card and precaution
+                    is cost upon and carriers in issuing this BILL of Lading.
+                    The Country Craft owner and or Agent shall not be
+                    responsible for the loss or damage occasioned by the act of
+                    God as defined under the shipping law, the King&apos;s
+                    enemies, fire and all and every peril and danger of Seas
+                    Rivers and navigation of whatsoever kind and nature. This
+                    BILL of Lading is not subject to any general average
+                    occasioned on account of jettison of cargo, damage and / or
+                    loss and / or destruction of cargo by fire, cyclone, heavy
+                    and moistures weather, tidal-wave high sacs water and cause
+                    or causes whereby the cargo carried by the carrier under
+                    this bill of Lading with other cargoes of particulars voyage
+                    is to be scarified to save the Country Craft and / or
+                    personnel crew and the other cargo carried, It is hereby
+                    expressly further agreed that no liability, attaches to the
+                    owners and or Agents of the Country Craft for the loss and /
+                    or damage of any nature whatsoever to the goods carried
+                    under this BILL of Lading prior to the loading on the
+                    subsequent to discharge from the Country Craft. The Country
+                    Craft is liable only from the time what the goods are put on
+                    its hoard till they are free from its tackle subject to the
+                    conditions and exceptions of this Bill of Lading.
+                  </p>
+
+                  <p class="terms-body terms-indent">
+                    Shippers are requested to note particularly the terms and
+                    conditions of the Bill of Lading. The Goods are shipped and
+                    the Bill of Lading granted subject to the following
+                    expressed conditions in addition to the terms, conditions
+                    and exceptions stated here in above
+                  </p>
+                </div>
+              </div>
+
+              <div class="bottom-footer">
+                <div class="footer-left">
+                  <div class="shipper-risk font-doc-serif">
+                    ON SHIPPER&apos;S RISK
+                  </div>
+                  <div class="witness-text font-doc-serif ink-stroke">
+                    IN WITNESS WHERE OF, THERE HAVE<br />
+                    BEEN EXECUTED BILLS OF LADING, ALL<br />
+                    OF THE SAME TENOR AND DATE, NO OF<br />
+                    WHICH BEING ACCOMPLISHED, THE<br />
+                    OTHER TO STAND VOID.
+                  </div>
+
+                  <div class="partner-block">
+                    <div class="partner-name font-doc-sans">
+                      MUHAMMAD ASLAM CO. &amp; PARTNERS L.L.C.
+                    </div>
+                    <div class="partner-address font-doc-serif">
+                      FLAT No. 301, 3RD FLOOR, AHMED BAHMAN BUILDING<br />
+                      OPP: NAIF POLICE STATION P.O. BOX No. 16052<br />
+                      DEIRA DUBAI, U.A.E.<br />
+                      PHONES; 2724556 - 2712891, FAX: 2724690<br />
+                      E-mail : maslam_co@hotmail.com
+                    </div>
+                  </div>
+                </div>
+
+                <div class="footer-right font-doc-serif ink-stroke">
+                  <div class="for-noor-sons">For Noor Sons</div>
+
+                  <div class="by-block">
+                    <div class="line-row gap-2px text-12px">
+                      <span class="nowrap">By</span>
+                      <span class="fill-line flex-1">
+                        <input
+                          type="text"
+                          data-field="signedBy"
+                          aria-label="Signed By"
+                        />
+                      </span>
+                    </div>
+                    <div class="as-agent">As Agent</div>
+                  </div>
+
+                  <div class="for-tindal">FOR THE TINDAL</div>
+
+                  <div class="line-row gap-2px bl-no-row">
+                    <span class="nowrap">B/L No. KD/</span>
+                    <span class="fill-line flex-1">
+                      <input
+                        type="text"
+                        data-field="blNoKd"
+                        aria-label="B/L Number KD"
+                      />
+                    </span>
+                  </div>
+
+                  <div class="line-row gap-3px dated-row">
+                    <span class="nowrap">Dated</span>
+                    <span class="fill-line flex-1">
+                      <input
+                        type="text"
+                        data-field="dated"
+                        aria-label="Dated"
+                      />
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+
+      <main id="view-saved" class="saved-main no-print hidden">
+        <div class="saved-card">
+          <div class="saved-card-header">
+            <div>
+              <h2 class="saved-title font-doc-serif">Saved Bills of Lading</h2>
+              <p class="saved-sub">
+                Records saved locally in this browser for quick reprinting on
+                Legal 8.5 × 14 in paper.
+              </p>
+            </div>
+            <input
+              type="text"
+              id="search-input"
+              class="search-input"
+              placeholder="Search B/L, shipper, vessel..."
+            />
+          </div>
+
+          <div id="saved-empty" class="saved-empty">
+            <p class="empty-title">No saved Bills of Lading yet</p>
+            <p class="empty-desc">
+              Fill out a Bill of Lading on the Legal Form sheet and click Save
+              B/L to store it here.
+            </p>
+            <button type="button" id="btn-open-form" class="btn-primary">
+              Open Legal Form
+            </button>
+          </div>
+
+          <div id="saved-table-wrap" class="table-scroll hidden">
+            <table class="saved-table">
+              <thead>
+                <tr>
+                  <th>B/L No.</th>
+                  <th>Shipper (M/s.)</th>
+                  <th>Country Craft</th>
+                  <th>Destination</th>
+                  <th>Dated</th>
+                  <th class="text-right">Actions</th>
+                </tr>
+              </thead>
+              <tbody id="saved-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+      </main>
+
+      <div id="print-modal" class="modal-backdrop no-print hidden">
+        <div class="modal-box">
+          <div class="modal-header">
+            <div>
+              <h3 class="modal-title font-doc-serif">
+                Legal Paper Print Settings
+              </h3>
+              <p class="modal-sub">
+                Page size is locked to Legal (8.5 × 14 in) in CSS. Verify these
+                settings in your print dialog:
+              </p>
+            </div>
+            <button type="button" id="btn-modal-close" class="modal-close">
+              ✕
+            </button>
+          </div>
+
+          <dl class="spec-list">
+            <div class="spec-row">
+              <dt>Paper Size</dt>
+              <dd>Legal (8.5 × 14 in) — Not A4</dd>
+            </div>
+            <div class="spec-row">
+              <dt>Orientation</dt>
+              <dd>Portrait</dd>
+            </div>
+            <div class="spec-row">
+              <dt>Margins</dt>
+              <dd>None / Minimum</dd>
+            </div>
+            <div class="spec-row">
+              <dt>Scale</dt>
+              <dd>100% (Default)</dd>
+            </div>
+            <div class="spec-row">
+              <dt>Headers &amp; Footers</dt>
+              <dd>Unchecked (Off)</dd>
+            </div>
+          </dl>
+
+          <div class="modal-actions">
+            <button type="button" id="btn-modal-cancel" class="btn-secondary">
+              Close
+            </button>
+            <button type="button" id="btn-modal-print" class="btn-primary">
+              Print Now
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/html2canvas-pro@1.5.8/dist/html2canvas-pro.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.2/dist/jspdf.umd.min.js"></script>
+    <script>
+      const STORAGE_KEY = 'noor_sons_saved_bols_v1';
+
+      const SAMPLE_DATA = {
+        shipperLine1: 'Al-Madina Rice & General Trading Co., Karachi',
+        shipperLine2: 'Plot No. 42, Timber Pond, Keamari, Karachi - Pakistan',
+        craftName: 'M.S.V. AL-NOOR EXPRESS',
+        egmNo: 'EGM-4418/26',
+        registrationNo: 'KHI-1942',
+        tonnage: '450 Metric Tons',
+        registeredAtPort: 'Karachi',
+        ownedBy: 'Haji Abdul Rehman & Sons',
+        tindalName: 'Nakhuda Ismail Baloch',
+        lyingAtPort: 'Karachi Port (Keamari)',
+        carriageTo: 'Port Rashid, Dubai (U.A.E.)',
+        marksAndNumbers: 'A.M.T.\nDUBAI\nNOS. 1/800\nMADE IN\nPAKISTAN',
+        noOfPackages: '800\nP.P. BAGS',
+        descriptionOfGoods:
+          'PAKISTANI SUPER KERNEL\nBASMATI RICE (NEW CROP)\nPACKED IN 50 KG P.P. BAGS\n\nFREIGHT TO PAY AT\nDESTINATION',
+        grossWt: '40,400 KGS',
+        netWt: '40,000 KGS',
+        originalBLs: 'THREE (3/3)',
+        formENo: 'FE-098214',
+        formEDate: '28-11-2026',
+        sBillNo: 'SB-77412',
+        sBillDate: '29-11-2026',
+        orderOfLine1: 'M/s. Al-Falah Foodstuff Trading L.L.C.',
+        orderOfLine2: 'Deira, Dubai, U.A.E.',
+        notifyLine1: 'M/s. Muhammad Aslam Co. & Partners L.L.C.',
+        notifyLine2: 'P.O. Box No. 16052, Deira Dubai, U.A.E.',
+        cAgent: 'Noor Sons, Kharadar, Karachi',
+        lcNo: 'TT / ADVANCE',
+        signedBy: 'Noor Sons Shipping',
+        blNoKd: '2026/0847',
+        dated: '01-12-2026',
+      };
+
+      const fieldEls = Array.from(document.querySelectorAll('[data-field]'));
+      const legalSheet = document.getElementById('legal-sheet');
+      const zoomContainer = document.getElementById('legal-zoom-container');
+      const saveFeedback = document.getElementById('save-feedback');
+      const savedCountEl = document.getElementById('saved-count');
+
+      const viewDocument = document.getElementById('view-document');
+      const viewSaved = document.getElementById('view-saved');
+      const workspaceBar = document.getElementById('workspace-bar');
+      const navDocument = document.getElementById('nav-document');
+      const navSaved = document.getElementById('nav-saved');
+      const printModal = document.getElementById('print-modal');
+
+      let savedRecords = loadRecords();
+      let feedbackTimer = null;
+
+      function loadRecords() {
+        try {
+          const raw = localStorage.getItem(STORAGE_KEY);
+          return raw ? JSON.parse(raw) : [];
+        } catch {
+          return [];
+        }
+      }
+
+      function persistRecords() {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(savedRecords));
+        } catch {
+          // Ignore storage quota errors
+        }
+        savedCountEl.textContent = String(savedRecords.length);
+      }
+
+      function showFeedback(msg) {
+        saveFeedback.textContent = msg;
+        if (feedbackTimer) clearTimeout(feedbackTimer);
+        feedbackTimer = setTimeout(() => {
+          saveFeedback.textContent = '';
+        }, 3000);
+      }
+
+      function getFormData() {
+        const obj = {};
+        fieldEls.forEach((el) => {
+          obj[el.dataset.field] = el.value;
+        });
+        return obj;
+      }
+
+      function setFormData(data) {
+        fieldEls.forEach((el) => {
+          el.value = data[el.dataset.field] || '';
+        });
+      }
+
+      function setView(view) {
+        if (view === 'document') {
+          viewDocument.classList.remove('hidden');
+          workspaceBar.classList.remove('hidden');
+          viewSaved.classList.add('hidden');
+          navDocument.classList.add('active');
+          navSaved.classList.remove('active');
+        } else {
+          viewDocument.classList.add('hidden');
+          workspaceBar.classList.add('hidden');
+          viewSaved.classList.remove('hidden');
+          navDocument.classList.remove('active');
+          navSaved.classList.add('active');
+          renderSavedTable();
+        }
+      }
+
+      function setEditMode(isEditable) {
+        fieldEls.forEach((el) => {
+          el.readOnly = !isEditable;
+        });
+        legalSheet.classList.toggle('clean-preview', !isEditable);
+        document.getElementById('mode-edit').classList.toggle('active', isEditable);
+        document.getElementById('mode-blank').classList.toggle('active', !isEditable);
+      }
+
+      function renderSavedTable() {
+        const query = document.getElementById('search-input').value.trim().toLowerCase();
+        const emptyEl = document.getElementById('saved-empty');
+        const tableWrap = document.getElementById('saved-table-wrap');
+        const tbody = document.getElementById('saved-tbody');
+
+        const filtered = savedRecords.filter((rec) => {
+          if (!query) return true;
+          const d = rec.data;
+          return (
+            (d.blNoKd || '').toLowerCase().includes(query) ||
+            (d.shipperLine1 || '').toLowerCase().includes(query) ||
+            (d.craftName || '').toLowerCase().includes(query) ||
+            (d.carriageTo || '').toLowerCase().includes(query)
+          );
+        });
+
+        if (filtered.length === 0) {
+          emptyEl.classList.remove('hidden');
+          tableWrap.classList.add('hidden');
+          return;
+        }
+
+        emptyEl.classList.add('hidden');
+        tableWrap.classList.remove('hidden');
+        tbody.innerHTML = '';
+
+        filtered.forEach((rec) => {
+          const tr = document.createElement('tr');
+          const blText = rec.data.blNoKd ? `KD/${rec.data.blNoKd}` : '—';
+          const dateText =
+            rec.data.dated || new Date(rec.savedAt).toLocaleDateString();
+
+          tr.innerHTML = `
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td class="text-right">
+              <button type="button" class="btn-secondary open-btn">Open</button>
+              <button type="button" class="btn-secondary delete-btn">Delete</button>
+            </td>
+          `;
+          const cells = tr.querySelectorAll('td');
+          cells[0].textContent = blText;
+          cells[1].textContent = rec.data.shipperLine1 || 'Blank Shipper';
+          cells[2].textContent = rec.data.craftName || '—';
+          cells[3].textContent = rec.data.carriageTo || '—';
+          cells[4].textContent = dateText;
+
+          tr.querySelector('.open-btn').addEventListener('click', () => {
+            setFormData(rec.data);
+            setEditMode(true);
+            setView('document');
+            showFeedback(`Loaded ${blText}`);
+          });
+
+          tr.querySelector('.delete-btn').addEventListener('click', () => {
+            savedRecords = savedRecords.filter((item) => item.id !== rec.id);
+            persistRecords();
+            renderSavedTable();
+          });
+
+          tbody.appendChild(tr);
+        });
+      }
+
+      async function exportLegalPdf() {
+        const btn = document.getElementById('btn-download-pdf');
+        btn.disabled = true;
+        btn.textContent = 'Generating PDF...';
+
+        const wasClean = legalSheet.classList.contains('clean-preview');
+        legalSheet.classList.add('clean-preview');
+
+        try {
+          if (document.fonts && document.fonts.ready) {
+            await document.fonts.ready;
+          }
+
+          const canvas = await window.html2canvas(legalSheet, {
+            scale: 3,
+            useCORS: true,
+            backgroundColor: '#ffffff',
+            width: 816,
+            height: 1344,
+            windowWidth: 816,
+            windowHeight: 1344,
+            onclone: (doc) => {
+              const z = doc.getElementById('legal-zoom-container');
+              if (z) {
+                z.style.transform = 'none';
+                z.style.marginBottom = '0px';
+              }
+              const f = doc.getElementById('legal-sheet-frame');
+              if (f) {
+                f.style.boxShadow = 'none';
+                f.style.border = 'none';
+              }
+            },
+          });
+
+          const {jsPDF} = window.jspdf;
+          const pdf = new jsPDF({
+            orientation: 'portrait',
+            unit: 'in',
+            format: [8.5, 14],
+            compress: true,
+          });
+          pdf.addImage(canvas.toDataURL('image/png'), 'PNG', 0, 0, 8.5, 14);
+          const blNo = getFormData().blNoKd.trim().replace(/[^a-zA-Z0-9_-]/g, '_');
+          pdf.save(`Noor-Sons-Bill-of-Lading-Legal${blNo ? '-' + blNo : ''}.pdf`);
+          showFeedback('Legal PDF downloaded (8.5 × 14 in)');
+        } catch {
+          showFeedback('PDF export failed — use Print instead');
+        } finally {
+          if (!wasClean) legalSheet.classList.remove('clean-preview');
+          btn.disabled = false;
+          btn.textContent = 'Download Legal PDF';
+        }
+      }
+
+      function printDocument() {
+        let insideIframe = false;
+        try {
+          insideIframe = window.self !== window.top;
+        } catch {
+          insideIframe = true;
+        }
+        if (insideIframe) {
+          exportLegalPdf();
+          return;
+        }
+        window.print();
+      }
+
+      function downloadHtmlSnapshot() {
+        const clone = legalSheet.cloneNode(true);
+        const current = getFormData();
+        const styles = document.getElementById('main-styles').textContent;
+
+        clone.querySelectorAll('[data-field]').forEach((el) => {
+          const val = current[el.dataset.field] || '';
+          if (el.tagName === 'TEXTAREA') {
+            const div = document.createElement('div');
+            div.style.whiteSpace = 'pre-wrap';
+            div.style.fontFamily = "'Tinos', 'Times New Roman', serif";
+            div.style.fontSize = '12px';
+            div.style.lineHeight = '1.35';
+            if (el.classList.contains('text-center')) div.style.textAlign = 'center';
+            div.textContent = val;
+            el.replaceWith(div);
+          } else {
+            const span = document.createElement('span');
+            span.style.padding = '0 4px 1px 4px';
+            span.style.fontFamily = "'Tinos', 'Times New Roman', serif";
+            span.style.fontSize = '12px';
+            span.style.lineHeight = '1';
+            span.textContent = val;
+            el.replaceWith(span);
+          }
+        });
+
+        const html = `<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>Noor Sons - Country Craft Bill of Lading</title>
+<link href="https://fonts.googleapis.com/css2?family=Arimo:wght@400;500;600;700&family=Tinos:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+<style>${styles}</style>
+</head>
+<body style="padding:24px;display:flex;justify-content:center;">
+${clone.outerHTML}
+</body>
+</html>`;
+
+        const blob = new Blob([html], {type: 'text/html;charset=utf-8'});
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'Noor-Sons-Bill-of-Lading-Legal.html';
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        URL.revokeObjectURL(url);
+        showFeedback('HTML file downloaded');
+      }
+
+      document.getElementById('brand-link').addEventListener('click', (e) => {
+        e.preventDefault();
+        setView('document');
+      });
+      navDocument.addEventListener('click', () => setView('document'));
+      navSaved.addEventListener('click', () => setView('saved'));
+      document.getElementById('btn-open-form').addEventListener('click', () => setView('document'));
+      document.getElementById('mode-edit').addEventListener('click', () => setEditMode(true));
+      document.getElementById('mode-blank').addEventListener('click', () => setEditMode(false));
+
+      document.getElementById('btn-sample').addEventListener('click', () => {
+        setFormData(SAMPLE_DATA);
+        setEditMode(true);
+        showFeedback('Sample shipment loaded');
+      });
+
+      document.getElementById('btn-clear').addEventListener('click', () => {
+        setFormData({});
+        showFeedback('Form cleared');
+      });
+
+      document.getElementById('btn-save').addEventListener('click', () => {
+        savedRecords.unshift({
+          id: `${Date.now()}-${Math.random().toString(36).slice(2, 7)}`,
+          savedAt: new Date().toISOString(),
+          data: getFormData(),
+        });
+        persistRecords();
+        showFeedback('Saved to archive');
+      });
+
+      document.getElementById('btn-download-pdf').addEventListener('click', exportLegalPdf);
+      document.getElementById('btn-download-html').addEventListener('click', downloadHtmlSnapshot);
+      document.getElementById('btn-print').addEventListener('click', printDocument);
+      document.getElementById('search-input').addEventListener('input', renderSavedTable);
+
+      document.querySelectorAll('.zoom-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const z = Number(btn.dataset.zoom);
+          document.querySelectorAll('.zoom-btn').forEach((b) => b.classList.remove('active'));
+          btn.classList.add('active');
+          zoomContainer.style.transform = z === 1 ? 'none' : `scale(${z})`;
+          zoomContainer.style.marginBottom = z === 1 ? '0px' : `${(z - 1) * 1344}px`;
+        });
+      });
+
+      document.getElementById('nav-print-guide').addEventListener('click', () => {
+        printModal.classList.remove('hidden');
+      });
+      document.getElementById('btn-modal-close').addEventListener('click', () => {
+        printModal.classList.add('hidden');
+      });
+      document.getElementById('btn-modal-cancel').addEventListener('click', () => {
+        printModal.classList.add('hidden');
+      });
+      document.getElementById('btn-modal-print').addEventListener('click', () => {
+        printModal.classList.add('hidden');
+        printDocument();
+      });
+
+      persistRecords();
+    </script>
+  </body>
+</html>
